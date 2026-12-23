@@ -86,6 +86,12 @@ export const REAL_IMPACT_HIGHLIGHTS: ImpactHighlight[] = [
       "Arrecadados em 3 mercados de Campo Mourão na Campanha do Meio Ambiente (mudas por 1 kg de alimento).",
   },
   {
+    value: "~148 kg",
+    label: "de tampinhas em ação contínua",
+    detail:
+      "Campanha contínua Tampinhas que Fazem o Bem: entregas para o Centro Transitório (SEMA) e para a PAIS (que acolhe ~300 animais).",
+  },
+  {
     value: "5 entidades",
     label: "atendidas na cidade",
     detail:
@@ -161,8 +167,8 @@ export const ACTIVITIES: ActivityDetail[] = [
     objectPosition: "center 43%",
     highlights: [
       "Entrega de cadeira de rodas ao Condomínio do Idoso em parceria com o Lions Clube e Projeto Aurora (UNESPAR)",
-      "Campanha contínua de lacres para aquisição de cadeiras de rodas e andadores (Sede do Lions e Restaurante BR3)",
-      "Apoio direto a instituições como Fazenda Esperança, Santa Casa, Casa de Passagem, Lar Dona Jacira e Lar Dom Bosco",
+      "Campanha contínua Tampinhas que Fazem o Bem: entregas de 48 kg (Centro Transitório/SEMA) e ~100 kg (PAIS – Protetores dos Animais) revertidas em ração, castração e cuidados",
+      "Campanha contínua de lacres para cadeiras de rodas e apoio direto a entidades como Fazenda Esperança, Santa Casa, Casa de Passagem, Lar Dona Jacira e Lar Dom Bosco",
     ],
     whatYouLearn: [
       "Mobilização comunitária e empatia",
@@ -170,6 +176,7 @@ export const ACTIVITIES: ActivityDetail[] = [
       "Trabalho em equipe com propósito real",
     ],
     exampleActions: [
+      "Tampinhas que Fazem o Bem (Contínua)",
       "Feira de Flores na Praça São José",
       "Campanha de Lacres Solidários",
       "20ª Feijoada Solidária com o Lions",
@@ -219,8 +226,8 @@ export const ACTIVITIES: ActivityDetail[] = [
     objectPosition: "center center",
     highlights: [
       "Campanha do Meio Ambiente: troca de mudas frutíferas por 1 kg de alimento que arrecadou 608 kg em 3 mercados",
-      "Cargos e comissões reais conduzidos pelos próprios jovens, com mentoria do Conselheiro LEO (C.LEO)",
-      "Desenvolvimento de oratória, planejamento de projetos e voluntariado certificado",
+      "Reciclagem contínua com impacto: união com LEO Sênior, Leoezinhos, Lions Clube e Escola Educare na campanha Tampinhas que Fazem o Bem (~148 kg em entregas para SEMA e PAIS)",
+      "Cargos e comissões reais conduzidos pelos próprios jovens, com mentoria do Conselheiro LEO (C.LEO) e voluntariado certificado",
     ],
     whatYouLearn: [
       "Oratória e segurança para se expressar",
@@ -260,7 +267,7 @@ export const TEEN_BENEFITS: AudienceBenefit[] = [
   {
     title: "Projetos que mudam Campo Mourão de verdade",
     description:
-      "De campanhas que somam mais de 600 kg de alimentos a feiras solidárias na Praça São José, você vê o resultado concreto do seu esforço.",
+      "De 608 kg de alimentos em campanha ambiental a entregas contínuas de tampinhas (~148 kg somados entre SEMA e PAIS) para animais resgatados, você vê o resultado concreto do seu esforço.",
   },
 ]
 

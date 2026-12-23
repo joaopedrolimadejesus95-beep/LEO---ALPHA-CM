@@ -385,7 +385,7 @@ export default function ClubLanding() {
             </div>
 
             {/* Real Club Impact Highlights */}
-            <div className="mt-9 grid gap-4 md:grid-cols-3">
+            <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {REAL_IMPACT_HIGHLIGHTS.map((stat) => (
                 <div
                   key={stat.value}
