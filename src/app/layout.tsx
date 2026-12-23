@@ -19,9 +19,33 @@ const jakarta = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://leo-alpha-amber.vercel.app"),
   title: "LEO Clube Alpha de Campo Mourão | Liderança, Amizade e Impacto",
   description:
     "Espaço oficial do LEO Clube Alpha de Campo Mourão (12 a 18 anos). Faça amizades, desenvolva liderança na prática e participe de ações sociais com o apoio do Lions Clube.",
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: "https://leo-alpha-amber.vercel.app/",
+    title: "LEO Clube Alpha de Campo Mourão | Liderança, Amizade e Impacto",
+    description:
+      "Espaço oficial do LEO Clube Alpha de Campo Mourão (12 a 18 anos). Faça amizades, desenvolva liderança na prática e participe de ações sociais com o apoio do Lions Clube.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Site Oficial do LEO Clube Alpha de Campo Mourão",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LEO Clube Alpha de Campo Mourão | Liderança, Amizade e Impacto",
+    description:
+      "Espaço oficial do LEO Clube Alpha de Campo Mourão (12 a 18 anos). Faça amizades, desenvolva liderança na prática e participe de ações sociais com o apoio do Lions Clube.",
+    images: ["/og-image.jpg"],
+  },
 }
 
 export const viewport: Viewport = {
