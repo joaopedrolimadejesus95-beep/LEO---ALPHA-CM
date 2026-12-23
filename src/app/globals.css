@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+:root {
+  --wine: #800020;
+  --wine-dark: #5b0018;
+  --wine-soft: #f7ecef;
+  --gold: #e4b83f;
+  --gold-bright: #f0c951;
+  --gold-ink: #322606;
+  --ink: #211c1c;
+  --paper: #fffdfa;
+  --paper-warm: #f8f3ec;
+  --line: #e7dfd8;
+  --muted-ink: #665f5d;
+  --success: #188038;
+  --danger: #b91c1c;
+  --danger-bg: #fef2f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.section-wrap {
+  width: min(1180px, 100% - 40px);
+  margin-inline: auto;
+}
+
+/* Focus indicator */
+:focus-visible {
+  outline: 3px solid #c99414;
+  outline-offset: 3px;
+}
+
+/* Visually hidden helper for live announcements */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Accessible native modal dialog rules */
+dialog.leo-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.leo-dialog::backdrop {
+  background: rgb(22 10 13 / 0.62);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.leo-dialog[open] {
+  display: grid;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.leo-dialog[open] {
+    animation: dialog-fade-in 0.22s ease-out both;
+  }
+
+  @keyframes dialog-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.985);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+/* Accessible mobile navigation drawer */
+dialog.leo-drawer {
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+dialog.leo-drawer:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.leo-drawer::backdrop {
+  background: rgb(22 10 13 / 0.56);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+dialog.leo-drawer[open] {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.leo-drawer-sheet {
+  width: min(22rem, 86vw);
+  height: 100svh;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-y: auto;
+  border-left: 1px solid var(--line);
+  box-shadow: -16px 0 40px rgb(33 28 28 / 0.16);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.leo-drawer[open] .leo-drawer-sheet {
+    animation: drawer-slide-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes drawer-slide-in {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}
+
+/* Accessible Tabs indicator (non-color indicator via border-block-end) */
+.leo-tab {
+  position: relative;
+}
+
+.leo-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--wine);
+}
+
+/* Accessible form controls & post-interaction validation */
+.leo-input,
+.leo-select,
+.leo-textarea {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-height: 48px;
+  width: 100%;
+  background: #fff;
+  color: var(--ink);
+  border: 1.5px solid #c9beb7;
+  border-radius: 0.625rem;
+  padding: 0.7rem 0.9rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.leo-textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.leo-input:focus,
+.leo-select:focus,
+.leo-textarea:focus {
+  border-color: var(--wine);
+}
+
+:is(.leo-input, .leo-select, .leo-textarea):is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--danger);
+  background-color: var(--danger-bg);
+}
+
+:is(.leo-input, .leo-select, .leo-textarea):is(:user-valid, .user-valid-fallback) {
+  border-color: var(--success);
+}
+
+.field-error-msg {
+  display: none;
+  color: var(--danger);
+  font-size: 0.875rem;
+  margin-top: 0.35rem;
+  font-weight: 500;
+}
+
+:is(.leo-input, .leo-select, .leo-textarea):is(:user-invalid, .user-invalid-fallback) + .field-error-msg {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Subtle dot pattern background */
+.bg-editorial-dots {
+  background-image: radial-gradient(rgb(128 0 32 / 0.09) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Gentle hover elevation only when reduced-motion is not requested */
+.card-interactive {
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-interactive {
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.28s ease;
+  }
+
+  .card-interactive:hover {
+    transform: translateY(-4px);
+  }
+}
