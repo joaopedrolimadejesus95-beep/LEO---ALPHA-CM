@@ -7,6 +7,7 @@ import {
   ChevronRight,
   Compass,
   HeartHandshake,
+  MapPin,
   ShieldCheck,
   Sparkles,
   Users,
@@ -19,6 +20,7 @@ import { MobileDrawer } from "@/components/mobile-drawer"
 import {
   ACTIVITIES,
   type ActivityDetail,
+  CLUB_ADDRESS,
   CLUB_INSTAGRAM_URL,
   CLUB_LOGO_URL,
   FAQ_ITEMS,
@@ -675,6 +677,38 @@ export default function ClubLanding() {
                   </li>
                 ))}
               </ol>
+
+              <div className="mt-6 rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-sm">
+                <div className="flex items-start gap-3">
+                  <MapPin
+                    className="mt-0.5 h-5 w-5 shrink-0 text-[var(--gold)]"
+                    aria-hidden="true"
+                  />
+                  <div className="grid gap-1">
+                    <span className="text-[11px] font-bold tracking-[0.14em] text-[#f5d987] uppercase">
+                      Onde nos encontramos
+                    </span>
+                    <p className="font-editorial text-lg font-medium text-white">
+                      {CLUB_ADDRESS.placeName}
+                    </p>
+                    <p className="text-sm text-[#f2dfe4]">
+                      {CLUB_ADDRESS.street}
+                    </p>
+                    <p className="text-xs text-[#f2dfe4]/85">
+                      {CLUB_ADDRESS.cityStateZip}
+                    </p>
+                    <a
+                      href={CLUB_ADDRESS.mapsUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-2 inline-flex min-h-11 w-fit items-center gap-1.5 rounded-lg border border-[var(--gold)]/70 bg-[var(--gold)]/15 px-3.5 text-xs font-bold tracking-[0.08em] text-[#f7e2a4] uppercase transition-colors hover:bg-[var(--gold)] hover:text-[var(--gold-ink)]"
+                    >
+                      Ver no Google Maps
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div>
@@ -825,6 +859,21 @@ export default function ClubLanding() {
                 <InstagramIcon className="h-4 w-4 text-[var(--wine)]" />
                 @leo.alpha.cm
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+              <a
+                href={CLUB_ADDRESS.mapsUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex w-fit items-start gap-2 text-sm text-[var(--muted-ink)] hover:text-[var(--wine)]"
+              >
+                <MapPin
+                  className="mt-0.5 h-4 w-4 shrink-0 text-[var(--wine)]"
+                  aria-hidden="true"
+                />
+                <span>
+                  {CLUB_ADDRESS.street}
+                  <span className="block text-xs">{CLUB_ADDRESS.cityStateZip}</span>
+                </span>
               </a>
               <button
                 type="button"

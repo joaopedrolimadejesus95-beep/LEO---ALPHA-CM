@@ -3,6 +3,14 @@ export const CLUB_INSTAGRAM_URL = "https://www.instagram.com/leo.alpha.cm/"
 export const CLUB_LOGO_URL =
   "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_6i7kx96i7kx96i7k-cbeNWEmWHgs6YcSkONYVU5TDjQfLbX.jpg"
 
+export const CLUB_ADDRESS = {
+  placeName: "Sede do Lions Clube de Campo Mourão",
+  street: "Av. João Bento, 1959 — Centro",
+  cityStateZip: "Campo Mourão - PR · CEP 87300-030",
+  mapsUrl:
+    "https://www.google.com/maps/place/Lions+Clube+de+Campo+Mour%C3%A3o/@-24.0419903,-52.3682556,17z/data=!3m1!4b1!4m6!3m5!1s0x94ed753640d139b9:0xaa8cf3cb555bb15!8m2!3d-24.0419903!4d-52.3682556!16s%2Fg%2F1tgd7prv?hl=pt-BR",
+}
+
 export interface GallerySlide {
   id: string
   indexLabel: string
@@ -260,7 +268,7 @@ export const PARENT_BENEFITS: AudienceBenefit[] = [
   {
     title: "Patrocinado pelo Lions Clube de Campo Mourão",
     description:
-      "O LEO Clube Alpha pertence ao Distrito LEO LD-6 do Lions Clubs International e conta com acompanhamento de Conselheiro LEO (C.LEO) e da sede do Lions local.",
+      "O LEO Clube Alpha pertence ao Distrito LEO LD-6 do Lions Clubs International e conta com acompanhamento de Conselheiro LEO (C.LEO) na sede do Lions (Av. João Bento, 1959 — Centro).",
   },
   {
     title: "Transparência total em cada atividade",
@@ -290,7 +298,7 @@ export const JOIN_STEPS = [
     number: "02",
     title: "Visite uma reunião ou ação",
     description:
-      "Você conhece a turma na sede do Lions Clube de Campo Mourão ou em uma campanha aberta, sem compromisso.",
+      "Você conhece a turma na sede do Lions Clube (Av. João Bento, 1959 — Centro) ou em uma campanha aberta, sem compromisso.",
   },
   {
     number: "03",
@@ -321,7 +329,7 @@ export const FAQ_ITEMS: FaqEntry[] = [
   {
     question: "Como funciona a segurança e a supervisão para menores de idade?",
     answer:
-      "O LEO Clube Alpha de Campo Mourão atua sob orientação do Lions Clube de Campo Mourão (Distrito LD-6) e acompanha suas atividades com Conselheiro LEO (C.LEO). Antes de qualquer ação ou evento, os responsáveis têm acesso direto aos detalhes de local, horários e programação.",
+      "O LEO Clube Alpha de Campo Mourão atua sob orientação do Lions Clube de Campo Mourão (Distrito LD-6), com sede na Av. João Bento, 1959 — Centro, e acompanha suas atividades com Conselheiro LEO (C.LEO). Antes de qualquer ação ou evento, os responsáveis têm acesso direto aos detalhes de local, horários e programação.",
   },
   {
     question: "Tem algum custo para participar?",

@@ -4,6 +4,7 @@ Site institucional e landing page de captação de novos associados do **LEO Clu
 
 - 🌐 **Site em produção:** [leo-alpha-amber.vercel.app](https://leo-alpha-amber.vercel.app/)
 - 📸 **Instagram oficial:** [@leo.alpha.cm](https://www.instagram.com/leo.alpha.cm/)
+- 📍 **Sede (Lions Clube de Campo Mourão):** Av. João Bento, 1959 — Centro, Campo Mourão - PR, CEP 87300-030 ([ver no Google Maps](https://www.google.com/maps/place/Lions+Clube+de+Campo+Mour%C3%A3o/@-24.0419903,-52.3682556,17z/data=!3m1!4b1!4m6!3m5!1s0x94ed753640d139b9:0xaa8cf3cb555bb15!8m2!3d-24.0419903!4d-52.3682556!16s%2Fg%2F1tgd7prv?hl=pt-BR))
 
 ---
 
