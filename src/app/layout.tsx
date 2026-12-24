@@ -32,10 +32,10 @@ export const metadata: Metadata = {
       "Espaço oficial do LEO Clube Alpha de Campo Mourão (12 a 18 anos). Faça amizades, desenvolva liderança na prática e participe de ações sociais com o apoio do Lions Clube.",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Site Oficial do LEO Clube Alpha de Campo Mourão",
+        url: "/og-image.jpg?v=2",
+        width: 1344,
+        height: 756,
+        alt: "LEO Clube Alpha de Campo Mourão — Faça amigos, lidere e transforme a comunidade",
       },
     ],
   },
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "LEO Clube Alpha de Campo Mourão | Liderança, Amizade e Impacto",
     description:
       "Espaço oficial do LEO Clube Alpha de Campo Mourão (12 a 18 anos). Faça amizades, desenvolva liderança na prática e participe de ações sociais com o apoio do Lions Clube.",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.jpg?v=2"],
   },
 }
 
